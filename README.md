@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Projeto_Iacd – Machine Learning Pipeline
 
 ## Overview
@@ -158,3 +159,6 @@ The project includes:
   - Generalization
 - Cross-validation ensured reliable evaluation
 - Pipelines helped maintain clean and reproducible code
+=======
+# Projeto_Iacd
+>>>>>>> f9fe0e3ea7a2e85e36bc2a9be147ffbaa7b69e72
