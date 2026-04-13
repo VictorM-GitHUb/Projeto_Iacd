@@ -1,0 +1,10 @@
+Lib/
+Scripts/
+*.dll
+*.pyd
+*.exe
+*.zip
+*.tar
+*.gz
+__pycache__/
+.ipynb_checkpoints/
